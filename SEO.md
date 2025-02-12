@@ -1,1 +1,1 @@
-Woa, it's a SEO
+SEO—short for search engine optimization—is about helping search engines understand your content, and helping users find your site and make a decision about whether they should visit your site through a search engine.
